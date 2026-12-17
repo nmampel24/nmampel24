@@ -78,7 +78,7 @@
 
 | Project | Description | Link |
 |---|---|---|
-| **Vehicle Rental App** | Android app for vehicle rental (Kotlin, Jetpack Compose, Retrofit, Spring Boot, MySQL) | [GitHub]([URL_DEL_REPOSITORI](https://gitlab.com/dam2/projecte2_equip3.git)) |
+| **Vehicle Rental App** | Android app for vehicle rental (Kotlin, Jetpack Compose, Retrofit, Spring Boot, MySQL) | [GitHub](https://gitlab.com/dam2/projecte2_equip3)) |
 | **Nothingan Pri – ERP/CRM** | MVP of an ERP/CRM for a vehicle rental company (Spring Boot, Thymeleaf, MongoDB) | [GitHub](https://github.com/nmampel24/nothingan-pri-erp-crm) |
 ---
 
