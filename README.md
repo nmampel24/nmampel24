@@ -22,6 +22,7 @@
 - 🤝 Used to teamwork: Git, sprints and client-style projects (web, backoffice, ERP and mobile)
 - 💬 Ask me about **web development, ERP and mobile apps**
 - 🔭 Open to internships and junior roles
+- 📱 Built Android screens for a vehicle rental app, consuming a REST API
 
 ---
 
@@ -34,6 +35,8 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![AsciiDoc](https://img.shields.io/badge/AsciiDoc-E40046?style=for-the-badge&logo=asciidoctor&logoColor=white)
 
 #### 🧩 Frameworks & libraries
 
@@ -44,6 +47,9 @@
 
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge&logo=square&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)
 
 #### 🧰 Database tools
 
@@ -55,11 +61,13 @@
 ![NetBeans](https://img.shields.io/badge/Apache%20NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
 #### 🔄 Version control & project management
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+![GitLab Issues](https://img.shields.io/badge/GitLab%20Issues-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
 #### 📦 Build tools
 
@@ -70,7 +78,8 @@
 
 | Project | Description | Link |
 |---|---|---|
-| **Nothingan Pri – ERP/CRM** | MVP of an ERP/CRM for a vehicle rental company (Spring Boot, Thymeleaf, MongoDB) | [GitHub](https://github.com/nmampel24/nothingan-pri-erp-crm)
+| **Vehicle Rental App** | Android app for vehicle rental (Kotlin, Jetpack Compose, Retrofit, Spring Boot, MySQL) | [GitHub](URL_DEL_REPOSITORI) |
+| **Nothingan Pri – ERP/CRM** | MVP of an ERP/CRM for a vehicle rental company (Spring Boot, Thymeleaf, MongoDB) | [GitHub](https://github.com/nmampel24/nothingan-pri-erp-crm) |
 ---
 
 ### 📊 My GitHub stats
